@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hu Jiexing — Portfolio</title>
+  <meta name="description" content="Hu Jiexing — engineering student building AI applications across software and hardware, with an eye on research & development." />
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#about">Skip to content</a>
+
+  <header class="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#hero">Hu&nbsp;Jiexing</a>
+      <nav class="nav__links" aria-label="Sections">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#repos">Repos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero">
+      <div class="container hero__inner">
+        <p class="hero__eyebrow reveal">Electronics &amp; Data Engineering</p>
+        <h1 class="hero__title reveal">Hu Jiexing</h1>
+        <p class="hero__tagline reveal">
+          Building practical AI applications across software and hardware — and exploring research &amp; development.
+        </p>
+        <div class="hero__actions reveal">
+          <a class="btn btn--primary" href="mailto:jiexinghu@gmail.com">Email</a>
+          <a class="btn" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/jiexing-hu/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section__title reveal">About</h2>
+        <div class="prose reveal">
+          <p>
+            I'm an Electronics &amp; Data Engineering student at SIT&ndash;TUM who enjoys working across the
+            whole stack &mdash; from circuits and hardware to data pipelines and machine learning. I like owning a
+            project end to end and being comfortable on both the software and the hardware side.
+          </p>
+          <p>
+            Lately I'm drawn to <strong>AI applications</strong> and <strong>research &amp; development</strong>,
+            and I prefer picking up whatever a problem needs rather than staying in one lane.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title reveal">Skills &amp; Focus</h2>
+        <div class="grid grid--skills">
+          <article class="card reveal">
+            <h3>AI &amp; Machine Learning</h3>
+            <p>Python, scikit-learn, XGBoost, data pipelines, RAG &amp; local LLMs.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Software</h3>
+            <p>Python, C / C++, Java, SQL, Flask, HTML / CSS, Git.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Data</h3>
+            <p>Pandas, NumPy, analysis &amp; visualization, MySQL, MongoDB.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Hardware &amp; Systems</h3>
+            <p>Electronic design, troubleshooting, PCB layout, MATLAB / Simulink.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Areas of Focus</h3>
+            <p>AI applications, research &amp; development, end-to-end software + hardware.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section__title reveal">Selected Projects</h2>
+        <div class="grid grid--projects">
+          <a class="card card--link reveal" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">
+            <h3>Predictive Modelling of Network Performance</h3>
+            <p>End-to-end ML pipeline forecasting quality-of-service metrics with gradient-boosted and random-forest regressors.</p>
+            <span class="card__cta">View on GitHub &rarr;</span>
+          </a>
+          <a class="card card--link reveal" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">
+            <h3>Local RAG with LLMs</h3>
+            <p>Retrieval-augmented generation over PDFs running a local large language model in Python.</p>
+            <span class="card__cta">View on GitHub &rarr;</span>
+          </a>
+          <a class="card card--link reveal" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">
+            <h3>Full-Stack Bookstore</h3>
+            <p>Flask web app with MySQL and MongoDB, a responsive UI, and full CRUD functionality.</p>
+            <span class="card__cta">View on GitHub &rarr;</span>
+          </a>
+          <a class="card card--link reveal" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">
+            <h3>Android Fall-Detection App</h3>
+            <p>Mobile app with cloud push notifications and location tracking, built from scratch.</p>
+            <span class="card__cta">View on GitHub &rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REPOS -->
+    <section id="repos" class="section section--alt">
+      <div class="container">
+        <h2 class="section__title reveal">Public Repositories</h2>
+        <p class="section__lead reveal">Pulled live from GitHub, most recently updated first.</p>
+        <div id="repos-grid" class="grid grid--repos" aria-live="polite">
+          <p class="repos__status" id="repos-status">Loading repositories&hellip;</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container contact">
+        <h2 class="section__title reveal">Get in Touch</h2>
+        <p class="section__lead reveal">Open to opportunities and interesting problems. The best way to reach me:</p>
+        <div class="contact__links reveal">
+          <a class="btn btn--primary" href="mailto:jiexinghu@gmail.com">jiexinghu@gmail.com</a>
+          <a class="btn" href="https://github.com/Hu-Jiexing" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://www.linkedin.com/in/jiexing-hu/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year">2026</span> Hu Jiexing. Built with plain HTML, CSS &amp; vanilla JS.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
