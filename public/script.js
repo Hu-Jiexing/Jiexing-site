@@ -2,6 +2,43 @@
 
 const GITHUB_USER = "Hu-Jiexing";
 
+/* ---------- Theme toggle (light / dark, persisted for the session) ---------- */
+(function initThemeToggle() {
+  const THEME_KEY = "theme";
+  const root = document.documentElement;
+  const toggle = document.getElementById("theme-toggle");
+  if (!toggle) return;
+
+  const icon = toggle.querySelector(".theme-toggle__icon");
+  const prefersDark = window.matchMedia("(prefers-color-scheme: dark)");
+
+  // The effective theme: an explicit choice if set, otherwise the system default.
+  function currentTheme() {
+    return root.getAttribute("data-theme") || (prefersDark.matches ? "dark" : "light");
+  }
+
+  function syncButton() {
+    const isDark = currentTheme() === "dark";
+    icon.textContent = isDark ? "☀️" : "🌙";
+    toggle.setAttribute("aria-pressed", String(isDark));
+    toggle.setAttribute("aria-label", isDark ? "Switch to light mode" : "Switch to dark mode");
+  }
+
+  toggle.addEventListener("click", () => {
+    const next = currentTheme() === "dark" ? "light" : "dark";
+    root.setAttribute("data-theme", next);
+    try { sessionStorage.setItem(THEME_KEY, next); } catch (e) { /* storage unavailable */ }
+    syncButton();
+  });
+
+  // If the user hasn't chosen explicitly, follow live system changes.
+  prefersDark.addEventListener("change", () => {
+    if (!root.hasAttribute("data-theme")) syncButton();
+  });
+
+  syncButton();
+})();
+
 /* ---------- Current year in footer ---------- */
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
